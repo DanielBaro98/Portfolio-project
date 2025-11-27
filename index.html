@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+    <title>Daniel | Frontend Student portfolio</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav>
+        <div class="logo">Daniel</div>
+        <ul class="nav-links">
+          <li><a href="#hero">Hjem</a></li>
+          <li><a href="#about">Om meg</a></li>
+          <li><a href="#learning">Læring</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="hero" class="hero-section">
+        <div class="hero-content">
+          <span class="welcome">Hei, Jeg er</span>
+          <h1>Daniel</h1>
+          <h2><span id="typing-text"></span><span class="switch">|</span></h2>
+        </div>
+
+        <div class="hero-grid">
+          <aside class="skills-column">
+            <h3>Ferdigheter</h3>
+            <div class="badge">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                alt="HTML"
+              />
+              <span>HTML</span>
+            </div>
+            <div class="badge">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                alt="CSS"
+              />
+              <span>CSS</span>
+            </div>
+            <div class="badge">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                alt="JavaScript"
+              />
+              <span>JavaScript</span>
+            </div>
+            <div class="badge">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                alt="React"
+              />
+              <span>React(påbegynt)</span>
+            </div>
+          </aside>
+          <div class="project-section">
+            <h3>Prosjekter</h3>
+            <div class="projects-column">
+              <div class="project-card">
+                <h4>Portfolio Nettside</h4>
+                <p>Personlig portfolio bygget med HTML, CSS og JavaScript</p>
+                <a href="#">Se prosjekt →</a>
+              </div>
+              <div class="project-card">
+                <h4>Logo quizzer</h4>
+                <p>laget Quiz game med HTML CSS og enkel JS</p>
+                <a href="#">Se prosjekt →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
